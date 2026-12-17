@@ -1,0 +1,8 @@
+Icones dos botoes (rodape do app)
+
+Pacote "Free Controller & Key Prompts" (Nintendo Switch), de Nicolae "Xelu" Berbece, Those Awesome Guys.
+Dedicado ao dominio publico (Creative Commons Zero, CC0 1.0): https://creativecommons.org/publicdomain/zero/1.0/
+Pagina do autor: https://thoseawesomeguys.com/prompts/
+
+O app usa os botoes A, B, X, Y, +, -, L, R, ZL e ZR, reduzidos para 34 px e recoloridos com a paleta
+do app (ferramentas/gerar_icones.py). A licenca nao exige credito; ele e dado por gratidao ao autor.

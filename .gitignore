@@ -1,0 +1,45 @@
+# ---- Compilação (o .nro vai em Releases; o GitHub Actions compila sozinho)
+build/
+*.nro
+*.nacp
+*.elf
+*.map
+*.o
+*.d
+
+# Lista de nomes de jogos baixada por ferramentas/gerar_titulos.py (o Actions gera de novo)
+romfs/titulos.txt
+
+# ---- Dados pessoais e chaves: NUNCA publicar
+*.dat
+*.keys
+prod.keys
+80000000000000f0*
+PRODINFO*
+*.nsp
+*.xci
+*.nsz
+*.nca
+# Arquivos que o próprio app grava no SD (caso a pasta seja copiada para cá)
+marcas.txt*
+nomes.txt*
+idioma.txt*
+capas/
+/config/
+
+# ---- Lixo de testes, pacotes baixados e arquivos soltos
+*.zip
+*.ppm
+__pycache__/
+*.pyc
+
+# ---- Editores, sistema e ferramentas locais
+# Instruções para o Claude Code: uso pessoal, não faz parte do projeto publicado
+CLAUDE.md
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.claude/
