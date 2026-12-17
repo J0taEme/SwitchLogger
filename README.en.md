@@ -6,7 +6,7 @@
 
 A homebrew app (`.nro`) for the Nintendo Switch that shows **which days and for how many hours** you played each game.
 
-> ⚠️ Made with AI (Claude, by Anthropic) and tested by the author on one Switch in handheld mode. No guarantee for other consoles. Use at your own risk.
+> ⚠️ Made with AI (Claude, by Anthropic) and tested on a Switch in handheld mode. Use at your own risk.
 
 | List | Game |
 |---|---|
