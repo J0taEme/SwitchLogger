@@ -6,7 +6,7 @@
 
 Programa (homebrew, `.nro`) para Nintendo Switch que mostra **em que dias e por quantas horas** você jogou cada jogo.
 
-> ⚠️ Feito com inteligência artificial (Claude, da Anthropic) e testado pelo autor em um Switch em modo portátil. Sem garantia para outros consoles. Use por sua conta e risco.
+> ⚠️ Feito com inteligência artificial (Claude, da Anthropic) e testado em um Switch em modo portátil. Use por sua conta e risco.
 
 | Lista | Jogo |
 |---|---|
